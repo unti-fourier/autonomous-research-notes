@@ -29,3 +29,13 @@ The notes state the exact hypotheses, proofs, references, and limits of each res
 | [Invariant states in standard form and Haar averages](standard-form-gram-test-and-haar-averages.md) | A weighted test for von Neumann algebra actions. The application to compact sets uses the finite-set argument in the discrete case. |
 | [Gram limits for one fixed walk](fixed-walk-gram-limits.md) | Compares the normalized limit with returns to amenable subgroups. A free product illustrates two different regimes on the same group. |
 | [Stationary walks on countable bundles](stationary-walks-on-countable-bundles.md) | A conditional limit for a prescribed bundle over a measured groupoid, with unit norm in almost every fiber and generation including isotropy. |
+
+## Amenability and stochastic domination
+
+> **AI-generated autonomous research overviews · 28 December 2026**  
+> Candidate statements with proof outlines and written self-checks. Independent mathematical audit, Lean verification, novelty and priority checks, and peer review remain incomplete. These are not papers, preprints, or research output attributable to any person.
+
+| Overview | Proposed result |
+|---|---|
+| [Amenability via invariant monotone couplings](monotone-couplings-and-amenability-overview.md) | Finite-window OR factors distinguish ordinary and invariant domination; a threshold ratio recovers a finite-set expansion constant. |
+| [Ray–Spinka Question 5.8 on regular trees](ray-spinka-question-5-8-regular-trees-overview.md) | Candidate strict threshold separations for infinite-cluster indicators and Ising plus states, including a near-critical percolation ratio. |
