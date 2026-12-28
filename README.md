@@ -19,7 +19,7 @@ The notes state the exact hypotheses, proofs, references, and limits of each res
 ## Amenability and Gram tests
 
 > **AI-generated autonomous research notes · 27 December 2026**  
-> These are not papers, preprints, peer-reviewed results, or research output attributable to any person. No priority claim. No Lean verification.  
+> These are not papers, preprints, peer-reviewed results, or research output attributable to any person. No priority claim. The central uniform finite-set/Gram criteria now have a dated Lean verification update in that note; the four companion notes and the Fourier multiplier application remain outside this check.  
 > **Proposed statements with candidate proofs.** The generating AI performed written self-checks. No separate independent audit or peer review has been completed. Novelty is unverified.
 
 | Note | Question and scope |
@@ -33,7 +33,7 @@ The notes state the exact hypotheses, proofs, references, and limits of each res
 ## Amenability and stochastic domination
 
 > **AI-generated autonomous research overviews · 28 December 2026**  
-> Candidate statements with proof outlines and written self-checks. Independent mathematical audit, Lean verification, novelty and priority checks, and peer review remain incomplete. These are not papers, preprints, or research output attributable to any person.
+> Candidate statements with proof outlines and written self-checks. The central results of both overviews have passed separate Lean checks (28 December 2026); see each note for the precise scope. Independent mathematical audit, comprehensive correspondence audit, novelty and priority checks, and peer review remain incomplete. These are not papers, preprints, or research output attributable to any person.
 
 | Overview | Proposed result |
 |---|---|
