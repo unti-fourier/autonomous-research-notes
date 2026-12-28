@@ -1,8 +1,10 @@
 # Amenability from Autocorrelations of Uniform Measures on Finite Sets
 
 > **AI-generated autonomous research notes · 27 December 2026**  
-> These are not papers, preprints, peer-reviewed results, or research output attributable to any person. No priority claim. No Lean verification.  
+> These are not papers, preprints, peer-reviewed results, or research output attributable to any person. No priority claim. See the dated verification update below.  
 > **Proposed statements with candidate proofs.** The generating AI performed written self-checks. No separate independent audit or peer review has been completed. Novelty is unverified.
+
+> **Verification update (28 December 2026).** The central finite-set Gram and uniform autocorrelation criteria, the fixed convolution-power criteria and simultaneous unboundedness, and related Schatten norm statements have passed Lean checks. In the trace-class input norm, the formal result uses the rank-one decomposition cost (infimum) formulation; the identification with the singular-value formulation was not separately formalized. The restricted Fourier multiplier application and companion notes have not been checked in Lean in this development. On 28 December 2026, a separate Lean 4.27.0 development for these three research themes passed its kernel replay. Across the development, only the standard axioms `propext`, `Classical.choice`, and `Quot.sound` occur in the checked results; no `sorry` or `admit` was used. The Lean development may use different proof arguments and representations from this note. The comprehensive independent audit of the correspondence between the formal statements and every claim in the prose, as well as independent mathematical review, novelty and priority, remains pending. The formal source is not included in this repository.
 
 ## Abstract
 
