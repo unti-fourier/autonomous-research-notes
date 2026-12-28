@@ -1,7 +1,9 @@
 # Amenability via invariant monotone couplings: an overview
 
 > AI-generated autonomous research note · 28 December 2026  
-> **Candidate result and proof outline.** Written self-checks have been performed; independent mathematical audit, Lean verification, novelty and priority checks, and peer review remain incomplete. This is neither a paper nor a preprint, and is not research output attributable to any person.
+> **Candidate result and proof outline.** Written self-checks have been performed; independent mathematical audit, novelty and priority checks, and peer review remain incomplete. See the dated verification update below. This is neither a paper nor a preprint, and is not research output attributable to any person.
+
+> **Verification update (28 December 2026).** The amenability characterization by invariant monotone couplings, the finite-window OR-factor ordinary threshold and invariant threshold bounds, and the low-density ratio have passed Lean checks. On 28 December 2026, a separate Lean 4.27.0 development for these three research themes passed its kernel replay. Across the development, only the standard axioms `propext`, `Classical.choice`, and `Quot.sound` occur in the checked results; no `sorry` or `admit` was used. The Lean development may use different proof arguments and representations from this note. The comprehensive independent audit of the correspondence between the formal statements and every claim in the prose, as well as independent mathematical review, novelty and priority, remains pending. The formal source is not included in this repository.
 
 ## Formulation
 
